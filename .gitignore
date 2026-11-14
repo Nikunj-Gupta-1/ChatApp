@@ -1,0 +1,12 @@
+# Keys & certificates (never push private keys)
+*.pem
+*.key
+my_key.pem
+
+# OS & Python artifacts
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
